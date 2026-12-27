@@ -1,8 +1,13 @@
+
 {
   "version": 2,
   "buildCommand": "npm run build",
-  "outputDirectory": "frontend/online-course-platform/dist/online-course-platform/browser",
+  "outputDirectory": "frontend/online-course-platform/dist/online-course-platform",
   "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api"
+    },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
